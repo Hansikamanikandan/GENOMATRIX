@@ -1,47 +1,42 @@
 # 🧬 GENOMATRIX
 ### A Laboratory of Java Generics
 
-![GENOMATRIX Banner](https://capsule-render.vercel.app/api?type=soft&color=0:071D2B,35:126E75,70:42B883,100:B8EBD0&height=230&section=header&text=GENOMATRIX&fontSize= sixty&fontColor=FFFFFF&animation=fadeIn&desc=One%20Type%20Parameter.%20Multiple%20Possibilities.&descSize=16&descAlignY=68)
+![GENOMATRIX Animated Banner](https://capsule-render.vercel.app/api?type=waving&color=0:071D2B,35:126E75,70:42B883,100:B8EBD0&height=220&section=header&text=GENOMATRIX&fontSize=60&fontColor=FFFFFF&fontAlignY=38&desc=ONE%20TYPE%20PARAMETER%20%7C%20MULTIPLE%20POSSIBILITIES&descSize=15&descAlignY=60&animation=twinkling)
 
-![Java](https://img.shields.io/badge/Java-Generics-orange?style=flat-square&logo=openjdk)
-![Type Safety](https://img.shields.io/badge/Type-Safety-42B883?style=flat-square)
-![Programs](https://img.shields.io/badge/Experiments-04-126E75?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Completed-2EA44F?style=flat-square)
+<p align="center">
+
+![Java](https://img.shields.io/badge/JAVA-GENERICS-orange?style=for-the-badge&logo=openjdk&logoColor=white)
+![Experiments](https://img.shields.io/badge/EXPERIMENTS-04-126E75?style=for-the-badge)
+![Concept](https://img.shields.io/badge/CONCEPT-TYPE%20SAFETY-42B883?style=for-the-badge)
+
+</p>
 
 ---
 
-## 🔬 THE EXPERIMENT
+## 🔬 01. THE EXPERIMENT
 
-What if one class could work with different numeric types?
+Can one Java class work with different numeric types?
 
-What if the same method could process different kinds of number arrays without rewriting the logic?
+Can one method perform the same operation on different numeric arrays?
 
-**GENOMATRIX** explores Java Generics through four practical experiments involving array summation and maximum element identification.
+**GENOMATRIX** explores the power of Java Generics through four practical experiments.
 
-The central idea:
+The foundation of this project is:
 
 ```java
 <T extends Number>
 ```
 
-One bounded type parameter. Different numeric types. Reusable logic.
+One generic type parameter. Four experiments. Reusable logic.
 
 ---
 
-## 🧪 LABORATORY EXPERIMENTS
+## 🧪 02. EXPERIMENT CHAMBERS
 
-| Experiment | Implementation | Operation |
-|---|---|---|
-| 01 | Generic Class | Sum of N numbers |
-| 02 | Generic Method | Sum of N numbers |
-| 03 | Generic Class | Maximum of N numbers |
-| 04 | Generic Method | Maximum of N numbers |
+<details>
+<summary><b>EXPERIMENT 01 — Sum Using Generic Class</b></summary>
 
-### EXPERIMENT 01 — SUM THROUGH A GENERIC CLASS
-
-A generic class receives an array of numeric values and calculates their sum.
-
-**Core logic:**
+Calculate the sum of N numbers using a generic class.
 
 ```java
 class GenericSum<T extends Number> {
@@ -59,11 +54,14 @@ class GenericSum<T extends Number> {
 }
 ```
 
-### EXPERIMENT 02 — SUM THROUGH A GENERIC METHOD
+**Concept:** Generic class and bounded type parameter.
 
-A generic method accepts an array and calculates its sum without requiring a separate generic class.
+</details>
 
-**Core logic:**
+<details>
+<summary><b>EXPERIMENT 02 — Sum Using Generic Method</b></summary>
+
+Calculate the sum of N numbers using a generic method.
 
 ```java
 public static <T extends Number> double calculateSum(T[] numbers) {
@@ -77,11 +75,14 @@ public static <T extends Number> double calculateSum(T[] numbers) {
 }
 ```
 
-### EXPERIMENT 03 — MAXIMUM THROUGH A GENERIC CLASS
+**Concept:** Generic method and numeric conversion.
 
-A generic class identifies the largest element by converting values to double for comparison.
+</details>
 
-**Core logic:**
+<details>
+<summary><b>EXPERIMENT 03 — Maximum Using Generic Class</b></summary>
+
+Find the largest element in an array using a generic class.
 
 ```java
 T maximum = numbers[0];
@@ -93,11 +94,14 @@ for (int i = 1; i < numbers.length; i++) {
 }
 ```
 
-### EXPERIMENT 04 — MAXIMUM THROUGH A GENERIC METHOD
+**Concept:** Generic class and maximum element identification.
 
-The same maximum-finding logic is implemented as a reusable generic method.
+</details>
 
-**Core logic:**
+<details>
+<summary><b>EXPERIMENT 04 — Maximum Using Generic Method</b></summary>
+
+Find the largest element using a generic method.
 
 ```java
 public static <T extends Number> T findMaximum(T[] numbers) {
@@ -113,42 +117,76 @@ public static <T extends Number> T findMaximum(T[] numbers) {
 }
 ```
 
+**Concept:** Generic method and numeric comparison.
+
+</details>
+
 ---
 
-## 🧬 HOW THE LOGIC FLOWS
-
-### The GENOMATRIX processing pipeline
+## 🧬 03. THE PROCESSING ENGINE
 
 ```mermaid
 flowchart TD
-    A([Numeric Array]) --> B[Generic Type T extends Number]
-    B --> C{Choose Operation}
-    C --> D[Calculate Sum]
-    C --> E[Find Maximum]
-    D --> F[Convert Using doubleValue]
-    E --> F
-    F --> G[Process Numeric Values]
-    G --> H([Display Result])
+    A([START]) --> B[Input N Numbers]
+    B --> C["T extends Number"]
+    C --> D{Select Operation}
+    D --> E[Calculate Sum]
+    D --> F[Find Maximum]
+    E --> G["Convert Using doubleValue()"]
+    F --> G
+    G --> H[Process Array Elements]
+    H --> I([Display Result])
 
     style A fill:#126E75,color:#fff
-    style H fill:#42B883,color:#071D2B
+    style C fill:#126E75,color:#fff
+    style I fill:#42B883,color:#071D2B
 ```
 
-### Generic Class vs Generic Method
+## ⚙️ 04. CLASS VS METHOD
 
 ```mermaid
 flowchart LR
-    A[Generic Programming] --> B[Generic Class]
+    A[Java Generics] --> B[Generic Class]
     A --> C[Generic Method]
+
     B --> D[Type Parameter at Class Level]
     C --> E[Type Parameter at Method Level]
-    D --> F[Reusable Object]
-    E --> G[Reusable Method]
+
+    D --> F[Object-Based Reusability]
+    E --> G[Method-Based Reusability]
 ```
+
+| Feature | Generic Class | Generic Method |
+|---|---|---|
+| Type parameter | Class declaration | Method declaration |
+| Reusability | Through objects | Through method calls |
+| Example | `GenericSum<T>` | `<T extends Number>` |
+| Application | Sum and maximum | Sum and maximum |
 
 ---
 
-## 📂 PROJECT STRUCTURE
+## 🧮 05. NUMERIC CONVERSION
+
+Why do we use `doubleValue()`?
+
+Java does not allow arithmetic operators directly on generic type variables.
+
+The `Number` class provides the `doubleValue()` method, allowing us to convert numeric values for calculations.
+
+| Input Type | Conversion |
+|---|---|
+| Integer | `doubleValue()` |
+| Float | `doubleValue()` |
+| Double | `doubleValue()` |
+| Long | `doubleValue()` |
+
+For maximum operations, the comparison uses converted values, but the original generic element is retained and returned.
+
+**No Comparable. No compareTo(). Only Number and doubleValue().**
+
+---
+
+## 📂 06. PROJECT STRUCTURE
 
 ```text
 GENOMATRIX/
@@ -170,26 +208,7 @@ GENOMATRIX/
 
 ---
 
-## ⚙️ THE SCIENCE BEHIND IT
-
-| Java Feature | Purpose |
-|---|---|
-| `T` | Represents a generic type |
-| `extends Number` | Restricts T to numeric wrapper types |
-| `doubleValue()` | Converts a numeric value into double |
-| Generic Class | Reuses logic through an object |
-| Generic Method | Reuses logic through a method |
-| Array | Stores N numeric elements |
-
-**Why use `doubleValue()`?**
-
-Java does not allow arithmetic operators directly on generic type variables. Since `Number` provides `doubleValue()`, we can convert values for addition and comparison.
-
-The maximum programs retain the original generic element rather than returning the converted double.
-
----
-
-## ▶️ RUN THE EXPERIMENTS
+## ▶️ 07. EXECUTION
 
 Clone the repository:
 
@@ -197,7 +216,7 @@ Clone the repository:
 git clone https://github.com/Hansikamanikandan/GENOMATRIX.git
 ```
 
-Example — Sum using Generic Class:
+Example: Sum using Generic Class
 
 ```bash
 cd GENOMATRIX/01_Sum_Generic_Class
@@ -205,35 +224,36 @@ javac SumGenericClass.java
 java SumGenericClass
 ```
 
-Repeat with the respective folder and public class name for the other experiments.
+Use the corresponding folder and class name for the other experiments.
 
 ---
 
-## 🌱 WHAT THIS PROJECT TEACHES
+## 🎯 08. LEARNING OUTCOMES
 
-- Understanding Java Generic Classes.
-- Understanding Java Generic Methods.
-- Using bounded type parameters.
-- Working with numeric wrapper classes.
-- Processing arrays using reusable logic.
-- Comparing numeric values using `doubleValue()`.
+- Generic classes
+- Generic methods
+- Bounded type parameters
+- Number class
+- Numeric conversion
+- Array processing
+- Reusable Java code
 
 ---
 
-## 👩‍💻 AUTHOR
+## 👩‍💻 DEVELOPER
 
 **Hansika B. M**
 
 Computer Science and Engineering
 
-[GitHub Profile](https://github.com/Hansikamanikandan)
+[![GitHub](https://img.shields.io/badge/GitHub-Hansikamanikandan-181717?style=for-the-badge&logo=github)](https://github.com/Hansikamanikandan)
 
 ---
 
 <p align="center">
 
-### 🧬 SAME LOGIC. DIFFERENT NUMERIC TYPES. REUSABLE CODE.
+### 🧬 ONE GENERIC FOUNDATION. FOUR PRACTICAL EXPERIMENTS.
 
-![Footer](https://capsule-render.vercel.app/api?type=wave&color=0:071D2B,50:126E75,100:42B883&height=120&section=footer&animation=twinkling)
+![Animated Footer](https://capsule-render.vercel.app/api?type=waving&color=0:071D2B,50:126E75,100:42B883&height=130&section=footer&animation=twinkling)
 
 </p>
